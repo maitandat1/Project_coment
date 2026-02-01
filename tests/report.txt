@@ -1,0 +1,78 @@
+test_auth_failures.php: PASS
+  PASS: register failure logged (bad email)
+  PASS: register failure logged (short password)
+  PASS: login failure logged
+  ALL AUTH FAILURE TESTS PASSED
+----------------------------------------
+test_auth_rate_limit.php: FAIL
+  FAIL: lockout not logged
+----------------------------------------
+test_avatar.php: PASS
+  PASS: save_avatar returns filename ()
+  PASS: avatar file exists
+  PASS: DB avatar updated
+  ALL TESTS PASSED
+----------------------------------------
+test_crud.php: PASS
+  PASS: department created
+  PASS: department updated
+  PASS: post created
+  PASS: post approved
+  PASS: comment created
+  PASS: comment approved
+  ALL CRUD TESTS PASSED
+----------------------------------------
+test_e2e.php: PASS
+  PASS: register created user in DB
+  PASS: login redirects to employee area
+  PASS: login as manager
+  PASS: post creation attempt with upload
+  PASS: post exists in DB
+  PASS: uploaded file exists in uploads/files
+  PASS: post exists in DB
+  PASS: comment submitted
+  PASS: comment exists in DB
+  PASS: post approved flash
+  PASS: post approved in DB
+  PASS: comment approved flash
+  PASS: comment approved in DB
+  PASS: department exists in DB
+  PASS: department updated visible
+  PASS: department deleted
+  ALL E2E PASSED
+----------------------------------------
+test_helpers.php: PASS
+  PASS: sanitize_filename preserves dots and replaces slashes
+  PASS: max_upload_size returns positive int (41943040)
+  PASS: flash set/get
+  PASS: flash cleared after get
+  PASS: save_uploaded_file success -> t_test_1769794279_d752480d.txt
+  PASS: save_uploaded_file respects max size
+  ALL TESTS PASSED
+----------------------------------------
+test_logging.php: PASS
+  PASS: log file created
+  PASS: log contains message
+  PASS: log rotated when large
+  done
+----------------------------------------
+test_logout_flash.php: PASS
+  PASS: logout flash present in session (inspect)
+----------------------------------------
+test_notifications.php: PASS
+  PASS: no config logged
+  PASS: webhook attempt logged
+----------------------------------------
+test_notifications_attachment.php: PASS
+  PASS: attach creation logged
+----------------------------------------
+test_send_mail.php: PASS
+  SKIP: ALERT_EMAIL not set
+----------------------------------------
+test_session_write.php: PASS
+  Wrote session id=rl1h6qk16l51ehcjt12te7u5u1
+  Checking file: \xampp\tmp\sess_rl1h6qk16l51ehcjt12te7u5u1
+  Size: 44
+  Contents:
+  flash|a:1:{s:7:"success";s:10:"hello-test";}
+----------------------------------------

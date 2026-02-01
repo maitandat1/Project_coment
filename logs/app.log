@@ -1,0 +1,139 @@
+[2026-01-30 18:31:22] INFO: notify_alerts: zip created at C:\xampp\htdocs\Project coment\includes/../logs/attach_1769794282.zip
+[2026-01-30 18:31:26] WARN: notify_alerts: PHPMailer error: SMTP Error: Could not connect to SMTP host. Failed to connect to server
+[2026-01-30 18:31:28] INFO: notify_alerts: mail to devnull@example.test sent=0
+[2026-01-30 18:34:47] INFO: login: session_id=3b9m0mkooh8s878puob6baucl1 session_file=\xampp\tmp\sess_3b9m0mkooh8s878puob6baucl1
+[2026-01-30 18:34:47] INFO: login: cookies=[]
+[2026-01-30 18:34:47] INFO: login: session contents=
+[2026-01-30 18:34:47] ERROR: login: flash success=null
+[2026-01-30 18:40:47] WARN: Admin password changed for admin@example.com
+[2026-01-30 18:41:16] INFO: login: session_id=rk36uvhdd0lj13pdg0vlgsj5b1 session_file=\xampp\tmp\sess_rk36uvhdd0lj13pdg0vlgsj5b1
+[2026-01-30 18:41:16] INFO: login: cookies=[]
+[2026-01-30 18:41:16] INFO: login: session contents=
+[2026-01-30 18:41:16] INFO: User login success id=60 email=admin@example.com
+[2026-01-30 18:42:12] INFO: login: session_id=3b9m0mkooh8s878puob6baucl1 session_file=\xampp\tmp\sess_3b9m0mkooh8s878puob6baucl1
+[2026-01-30 18:42:12] INFO: login: cookies={"PHPSESSID":"3b9m0mkooh8s878puob6baucl1"}
+[2026-01-30 18:42:12] INFO: login: session contents=
+[2026-01-30 18:42:12] ERROR: login: flash success=null
+[2026-01-30 18:42:18] INFO: login: session_id=3b9m0mkooh8s878puob6baucl1 session_file=\xampp\tmp\sess_3b9m0mkooh8s878puob6baucl1
+[2026-01-30 18:42:18] INFO: login: cookies={"PHPSESSID":"3b9m0mkooh8s878puob6baucl1"}
+[2026-01-30 18:42:18] INFO: login: session contents=
+[2026-01-30 18:42:18] INFO: User login success id=60 email=admin@example.com
+[2026-01-30 18:45:11] INFO: login: session_id=enses5rv28m3saahq96gl07th7 session_file=\xampp\tmp\sess_enses5rv28m3saahq96gl07th7
+[2026-01-30 18:45:11] INFO: login: cookies=[]
+[2026-01-30 18:45:11] INFO: login: session contents=
+[2026-01-30 18:45:11] INFO: User login success id=60 email=admin@example.com
+[2026-01-30 18:45:53] INFO: login: session_id=5jv0npaaqt14vcon0v8ret9k8e session_file=\xampp\tmp\sess_5jv0npaaqt14vcon0v8ret9k8e
+[2026-01-30 18:45:53] INFO: login: cookies=[]
+[2026-01-30 18:45:53] INFO: login: session contents=
+[2026-01-30 18:45:54] INFO: User login success id=60 email=admin@example.com
+[2026-01-30 18:48:09] INFO: login: session_id=dbj54lj7nv3ljar2icdcq9fja2 session_file=\xampp\tmp\sess_dbj54lj7nv3ljar2icdcq9fja2
+[2026-01-30 18:48:09] INFO: login: cookies=[]
+[2026-01-30 18:48:09] INFO: login: session contents=
+[2026-01-30 18:48:09] INFO: User login success id=60 email=admin@example.com
+[2026-01-30 18:56:05] INFO: login: session_id=oht9olhvsu5bt6q27443r7hv9t session_file=\xampp\tmp\sess_oht9olhvsu5bt6q27443r7hv9t
+[2026-01-30 18:56:05] INFO: login: cookies=[]
+[2026-01-30 18:56:05] INFO: login: session contents=
+[2026-01-30 18:56:05] INFO: User login success id=60 email=admin@example.com
+[2026-01-30 19:48:39] INFO: login: session_id=rkqr85uehfjc0k5g2kgkpjpdpk session_file=\xampp\tmp\sess_rkqr85uehfjc0k5g2kgkpjpdpk
+[2026-01-30 19:48:39] INFO: login: cookies={"PHPSESSID":"rkqr85uehfjc0k5g2kgkpjpdpk"}
+[2026-01-30 19:48:39] INFO: login: session contents=
+[2026-01-30 19:48:39] ERROR: login: flash success=null
+[2026-01-30 19:48:45] INFO: login: session_id=rkqr85uehfjc0k5g2kgkpjpdpk session_file=\xampp\tmp\sess_rkqr85uehfjc0k5g2kgkpjpdpk
+[2026-01-30 19:48:45] INFO: login: cookies={"PHPSESSID":"rkqr85uehfjc0k5g2kgkpjpdpk"}
+[2026-01-30 19:48:45] INFO: login: session contents=
+[2026-01-30 19:48:45] INFO: User login success id=60 email=admin@example.com
+[2026-01-30 19:48:58] INFO: login: session_id=dal2tgrokfgsjafbp37nrkf1bc session_file=\xampp\tmp\sess_dal2tgrokfgsjafbp37nrkf1bc
+[2026-01-30 19:48:58] INFO: login: cookies={"PHPSESSID":"dal2tgrokfgsjafbp37nrkf1bc"}
+[2026-01-30 19:48:58] INFO: login: session contents=
+[2026-01-30 19:48:58] ERROR: login: flash success=null
+[2026-01-30 19:49:27] INFO: login: session_id=dal2tgrokfgsjafbp37nrkf1bc session_file=\xampp\tmp\sess_dal2tgrokfgsjafbp37nrkf1bc
+[2026-01-30 19:49:27] INFO: login: cookies={"PHPSESSID":"dal2tgrokfgsjafbp37nrkf1bc"}
+[2026-01-30 19:49:27] INFO: login: session contents=
+[2026-01-30 19:49:27] INFO: User login success id=61 email=manager@example.com
+[2026-01-30 19:50:12] INFO: login: session_id=tce7qrg9r5r0dsm9s69821ro62 session_file=\xampp\tmp\sess_tce7qrg9r5r0dsm9s69821ro62
+[2026-01-30 19:50:12] INFO: login: cookies={"PHPSESSID":"tce7qrg9r5r0dsm9s69821ro62"}
+[2026-01-30 19:50:12] INFO: login: session contents=
+[2026-01-30 19:50:12] ERROR: login: flash success=null
+[2026-01-30 19:50:30] INFO: login: session_id=tce7qrg9r5r0dsm9s69821ro62 session_file=\xampp\tmp\sess_tce7qrg9r5r0dsm9s69821ro62
+[2026-01-30 19:50:30] INFO: login: cookies={"PHPSESSID":"tce7qrg9r5r0dsm9s69821ro62"}
+[2026-01-30 19:50:30] INFO: login: session contents=
+[2026-01-30 19:50:30] INFO: login: failed attempt computed attempts=1 prior=0 ip=::1
+[2026-01-30 19:50:30] INFO: login: inserted login_attempts ip=::1 attempts=1 locked_until=
+[2026-01-30 19:50:30] INFO: login: after write login_attempts=[{"ip_address":"::1","attempts":1,"last_attempt_at":"2026-01-31 01:50:30","locked_until":null}]
+[2026-01-30 19:50:30] WARN: User login failed email=employee@example.com ip=::1
+[2026-01-30 19:50:30] ERROR: login: flash success=null
+[2026-01-30 19:50:45] INFO: login: session_id=tce7qrg9r5r0dsm9s69821ro62 session_file=\xampp\tmp\sess_tce7qrg9r5r0dsm9s69821ro62
+[2026-01-30 19:50:45] INFO: login: cookies={"PHPSESSID":"tce7qrg9r5r0dsm9s69821ro62"}
+[2026-01-30 19:50:45] INFO: login: session contents=
+[2026-01-30 19:50:45] INFO: User login success id=62 email=employee@example.com
+[2026-01-30 19:50:56] INFO: User logout id=62
+[2026-01-30 19:50:56] INFO: logout: flash cookie set for user=62
+[2026-01-30 19:50:56] INFO: login: session_id=fbq05bjn731hpel4u0itvjq9gl session_file=\xampp\tmp\sess_fbq05bjn731hpel4u0itvjq9gl
+[2026-01-30 19:50:56] INFO: login: cookies={"flash_success":"B\u1ea1n \u0111\u00e3 \u0111\u0103ng xu\u1ea5t"}
+[2026-01-30 19:50:56] INFO: login: session contents=
+[2026-01-30 19:50:56] ERROR: login: flash success="B\u1ea1n \u0111\u00e3 \u0111\u0103ng xu\u1ea5t"
+[2026-01-30 19:51:16] INFO: login: session_id=fbq05bjn731hpel4u0itvjq9gl session_file=\xampp\tmp\sess_fbq05bjn731hpel4u0itvjq9gl
+[2026-01-30 19:51:16] INFO: login: cookies={"PHPSESSID":"fbq05bjn731hpel4u0itvjq9gl"}
+[2026-01-30 19:51:16] INFO: login: session contents=
+[2026-01-30 19:51:16] INFO: User login success id=61 email=manager@example.com
+[2026-01-30 19:52:26] INFO: login: session_id=bm4is8h3fghg3ml5jiehlkqca2 session_file=\xampp\tmp\sess_bm4is8h3fghg3ml5jiehlkqca2
+[2026-01-30 19:52:26] INFO: login: cookies={"PHPSESSID":"bm4is8h3fghg3ml5jiehlkqca2"}
+[2026-01-30 19:52:26] INFO: login: session contents=
+[2026-01-30 19:52:26] ERROR: login: flash success=null
+[2026-01-30 19:52:29] INFO: login: session_id=bm4is8h3fghg3ml5jiehlkqca2 session_file=\xampp\tmp\sess_bm4is8h3fghg3ml5jiehlkqca2
+[2026-01-30 19:52:29] INFO: login: cookies={"PHPSESSID":"bm4is8h3fghg3ml5jiehlkqca2"}
+[2026-01-30 19:52:29] INFO: login: session contents=
+[2026-01-30 19:52:29] INFO: User login success id=60 email=admin@example.com
+[2026-01-30 19:52:41] ERROR: Role changed for user=62 to role=3 by admin
+[2026-01-30 19:53:11] INFO: login: session_id=tmuhh947edjoose71u1qofun4v session_file=\xampp\tmp\sess_tmuhh947edjoose71u1qofun4v
+[2026-01-30 19:53:11] INFO: login: cookies={"PHPSESSID":"tmuhh947edjoose71u1qofun4v"}
+[2026-01-30 19:53:11] INFO: login: session contents=
+[2026-01-30 19:53:11] ERROR: login: flash success=null
+[2026-01-31 06:52:17] INFO: login: session_id=06159drau228kikkjibfraspd7 session_file=\xampp\tmp\sess_06159drau228kikkjibfraspd7
+[2026-01-31 06:52:17] INFO: login: cookies=[]
+[2026-01-31 06:52:17] INFO: login: session contents=
+[2026-01-31 06:52:17] ERROR: login: flash success=null
+[2026-01-31 06:52:21] INFO: login: session_id=06159drau228kikkjibfraspd7 session_file=\xampp\tmp\sess_06159drau228kikkjibfraspd7
+[2026-01-31 06:52:21] INFO: login: cookies={"PHPSESSID":"06159drau228kikkjibfraspd7"}
+[2026-01-31 06:52:21] INFO: login: session contents=
+[2026-01-31 06:52:21] INFO: User login success id=60 email=admin@example.com
+[2026-02-01 10:49:24] INFO: login: session_id=8fhupjguh299dpjfnj9vklgcqu session_file=\xampp\tmp\sess_8fhupjguh299dpjfnj9vklgcqu
+[2026-02-01 10:49:24] INFO: login: cookies=[]
+[2026-02-01 10:49:24] INFO: login: session contents=
+[2026-02-01 10:49:24] ERROR: login: flash success=null
+[2026-02-01 10:49:26] INFO: login: session_id=8fhupjguh299dpjfnj9vklgcqu session_file=\xampp\tmp\sess_8fhupjguh299dpjfnj9vklgcqu
+[2026-02-01 10:49:26] INFO: login: cookies={"PHPSESSID":"8fhupjguh299dpjfnj9vklgcqu"}
+[2026-02-01 10:49:26] INFO: login: session contents=
+[2026-02-01 10:49:26] INFO: User login success id=60 email=admin@example.com
+[2026-02-01 10:51:22] INFO: login: session_id=idut63bgiv57av1erhidggg7lr session_file=\xampp\tmp\sess_idut63bgiv57av1erhidggg7lr
+[2026-02-01 10:51:22] INFO: login: cookies={"PHPSESSID":"idut63bgiv57av1erhidggg7lr"}
+[2026-02-01 10:51:22] INFO: login: session contents=
+[2026-02-01 10:51:22] ERROR: login: flash success=null
+[2026-02-01 10:51:25] INFO: login: session_id=idut63bgiv57av1erhidggg7lr session_file=\xampp\tmp\sess_idut63bgiv57av1erhidggg7lr
+[2026-02-01 10:51:25] INFO: login: cookies={"PHPSESSID":"idut63bgiv57av1erhidggg7lr"}
+[2026-02-01 10:51:25] INFO: login: session contents=
+[2026-02-01 10:51:25] INFO: User login success id=61 email=manager@example.com
+[2026-02-01 10:52:27] INFO: login: session_id=bfeh5aq7dqta50su922k4701pj session_file=\xampp\tmp\sess_bfeh5aq7dqta50su922k4701pj
+[2026-02-01 10:52:27] INFO: login: cookies={"PHPSESSID":"bfeh5aq7dqta50su922k4701pj"}
+[2026-02-01 10:52:27] INFO: login: session contents=
+[2026-02-01 10:52:27] ERROR: login: flash success=null
+[2026-02-01 10:52:29] INFO: login: session_id=bfeh5aq7dqta50su922k4701pj session_file=\xampp\tmp\sess_bfeh5aq7dqta50su922k4701pj
+[2026-02-01 10:52:29] INFO: login: cookies={"PHPSESSID":"bfeh5aq7dqta50su922k4701pj"}
+[2026-02-01 10:52:29] INFO: login: session contents=
+[2026-02-01 10:52:29] INFO: User login success id=60 email=admin@example.com
+[2026-02-01 10:53:55] INFO: login: session_id=6anelnrehn6eanoh8ursqphhh1 session_file=\xampp\tmp\sess_6anelnrehn6eanoh8ursqphhh1
+[2026-02-01 10:53:55] INFO: login: cookies={"PHPSESSID":"6anelnrehn6eanoh8ursqphhh1"}
+[2026-02-01 10:53:55] INFO: login: session contents=
+[2026-02-01 10:53:55] ERROR: login: flash success=null
+[2026-02-01 10:54:46] INFO: login: session_id=6anelnrehn6eanoh8ursqphhh1 session_file=\xampp\tmp\sess_6anelnrehn6eanoh8ursqphhh1
+[2026-02-01 10:54:46] INFO: login: cookies={"PHPSESSID":"6anelnrehn6eanoh8ursqphhh1"}
+[2026-02-01 10:54:46] INFO: login: session contents=
+[2026-02-01 10:54:46] INFO: login: failed attempt computed attempts=1 prior=0 ip=::1
+[2026-02-01 10:54:46] INFO: login: inserted login_attempts ip=::1 attempts=1 locked_until=
+[2026-02-01 10:54:46] INFO: login: after write login_attempts=[{"ip_address":"::1","attempts":1,"last_attempt_at":"2026-02-01 16:54:46","locked_until":null}]
+[2026-02-01 10:54:46] WARN: User login failed email=employee@example.com ip=::1
+[2026-02-01 10:54:46] ERROR: login: flash success=null
+[2026-02-01 10:55:25] INFO: login: session_id=6anelnrehn6eanoh8ursqphhh1 session_file=\xampp\tmp\sess_6anelnrehn6eanoh8ursqphhh1
+[2026-02-01 10:55:25] INFO: login: cookies={"PHPSESSID":"6anelnrehn6eanoh8ursqphhh1"}
+[2026-02-01 10:55:25] INFO: login: session contents=
+[2026-02-01 10:55:26] INFO: User login success id=62 email=employee@example.com

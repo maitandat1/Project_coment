@@ -1,0 +1,7 @@
+{
+  "name": "project-coment/notify",
+  "description": "Composer for Project coment utilities",
+  "require": {
+    "phpmailer/phpmailer": "^7.0"
+  }
+}
